@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vida em Baixo d'Água — Sustentabilidade</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            background-color: #f0f8ff; /* Cor de fundo suave */
+            color: #333333; /* Texto escuro para contraste */
+            overflow-x: hidden;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap; /* Permite que os itens se movam para a próxima linha se não houver espaço */
+            gap: 1.5rem; /* Espaço entre os itens */
+        }
+
+        header {
+            position: fixed; /* Fixa no topo da tela */
+            top: 0; left: 0; right: 0; /* Ocupa toda a largura */
+            background: rgba(98, 214, 213, 0.9); /* Verde musgo translúcido */
+            backdrop-filter: blur(6px); /* Desfoque de fundo */
+            display: flex; /* Alinha logo e menu */
+            justify-content: space-between; /* Espaço entre logo e navegação */
+            align-items: center; /* Centraliza verticalmente */
+            padding: 1rem 2rem; /* Espaçamento interno */
+            z-index: 1000; /* Fica acima dos outros elementos */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Sombra para profundidade */
+        }
+
+        header .logo {
+            display: flex; /* Coloca ícone e texto lado a lado */
+            align-items: center;
+        }
+
+        header .logo img {
+            width: 50px; /* Tamanho da imagem */
+            height: auto; /* Mantém a proporção da imagem */
+            margin-right: 0.5rem; /* Espaço entre a imagem e o texto */
+        }
+
+        nav a {
+            text-decoration: none; /* Remove sublinhado */
+            color: #333; /* Cor do texto do menu */
+            font-weight: bold; /* Negrito */
+            transition: color 0.3s; /* Transição suave */
+        }
+
+        nav a:hover {
+            color: #0077be; /* Cor ao passar o mouse */
+        }
+
+        .container {
+            max-width: 1100px; 
+            margin: auto; 
+            padding: 2rem; /* Aumenta o padding para telas menores */
+            text-align: center; /* Centraliza o texto */
+        }
+
+        .hero h2 {
+            font-size: 2.5rem; /* Tamanho da fonte da frase */
+            margin: 20px 0; /* Margem para espaçamento */
+            text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7); /* Sombra para o texto */
+        }
+
+        .grid { 
+            display: grid; 
+            gap: 20px; 
+        }
+
+        .eco-grid, .specie-grid, .threat-grid, .action-grid {
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        }
+
+        .card {
+            background: #ffffff; /* Fundo branco */
+            padding: 1rem; /* Padding em rem */
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,.1); /* Sombra leve */
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px; /* Altura fixa para as imagens */
+            object-fit: cover; /* Mantém a proporção e cobre a área */
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .card h3 { 
+            margin-bottom: 6px; 
+            color: #0077be; /* Cor azul */
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+        }
+
+        .ok { background: #4ade80; color: #062a15; }
+        .vuln { background: #fbbf24; color: #4a3502; }
+        .crit { background: #fb7185; color: #3a020b; }
+
+        input {
+            padding: 8px;
+            border-radius: 8px;
+            border: 1px solid #ccc; /* Borda leve */
+            margin-bottom: 20px;
+            width: 100%;
+        }
+
+        /* Media Queries */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column; /* Alinha logo e menu verticalmente */
+                padding: 1rem; /* Ajusta o padding */
+            }
+
+            nav ul {
+                flex-direction: column; /* Alinha os itens do menu verticalmente */
+                align-items: center; /* Centraliza os itens */
+            }
+
+            .container {
+                padding: 1rem; /* Ajusta o padding */
+            }
+
+            .hero h2 {
+                font-size: 2rem; /* Reduz o tamanho da fonte */
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="C:\Users\iasmy\OneDrive\Desktop\Logo_Terra_e_Mar_Subaquático-removebg-preview.png" alt="Logo Conexão Sustentável"> <!-- Substitua pelo caminho da sua imagem -->
+        Conexão Sustentável
+    </div>
+    <nav>
+        <ul>
+            <li><a href="https://projetocearacientifico.github.io/inicial/">Início</a></li>
+            <li><a href="https://projetocearacientifico.github.io/ameacas/">Ameaças à vida Marinha</a></li>
+            <li><a href="https://projetocearacientifico.github.io/sustentabilidad/">Sustentabilidade na prática</a></li>
+            <li><a href="https://projetocearacientifico.github.io/curiosidades1/">Curiosidades do fundo do mar</a></li>
+            <li><a href="https://projetocearacientifico.github.io/quiz_novo/">Quiz</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Preservando os Ecossistemas Marinhos</h2>
+</div>
+
+<div class="container">
+
+    <!-- Ecossistemas -->
+    <section>
+        <h2>Ecossistemas</h2>
+        <div class="grid eco-grid">
+            <div class="card">
+                <img src="C:\Users\iasmy\OneDrive\Desktop\os-recifes-corais-sao-os-ecossistemas-com-maior-biodiversidade-58e26f9212a33.webp" alt="Recifes de Coral">
+                <h3>Recifes de Coral</h3>
+                <p>Um dos ecossistemas mais diversos, abrigando milhares de espécies.</p>
+            </div>
+            <div class="card">
+                <img src="C:\Users\iasmy\OneDrive\Desktop\a20d3ea5231fb89754c4eeafa2850b2d.jpg" alt="Pradarias Marinhas">
+                <h3>Pradarias Marinhas</h3>
+                <p>Plantas subaquáticas que fornecem alimento e abrigo para várias espécies.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Espécies -->
+    <section>
+        <h2>Espécies</h2>
+        <input type="text" id="search" placeholder="Pesquisar espécie...">
+        <div class="grid specie-grid" id="species-list">
+            <div class="card specie">
+                <img src="C:\Users\iasmy\OneDrive\Desktop\F02_035_1.jpg" alt="Tartaruga-de-pente">
+                <h3>Tartaruga-de-pente</h3>
+                <span class="badge crit">Em perigo crítico</span>
+                <p>Habita recifes tropicais, ameaçada pela poluição e pesca.</p>
+            </div>
+            <div class="card specie">
+                <img src="C:\Users\iasmy\OneDrive\Desktop\img_5837-jjkmghdktx.webp" alt="Peixe-palhaço">
+                <h3>Peixe-palhaço</h3>
+                <span class="badge ok">Pouco preocupante</span>
+                <p>Vive em simbiose com anêmonas-do-mar, ganhando proteção.</p>
+            </div>
+            <div class="card specie">
+                <img src="C:\Users\iasmy\OneDrive\Desktop\Exoticos-Cavalo-Marinho-1.jpg" alt="Cavalo-marinho">
+                <h3>Cavalo-marinho</h3>
+                <span class="badge vuln">Vulnerável</span>
+                <p>Encontra-se em pradarias marinhas e manguezais, ameaçado por captura.</p>
+            </div>
+            <div class="card specie">
+                <img src="C:\Users\iasmy\OneDrive\Desktop\28AS511.jpg" alt="Arraia-jamanta">
+                <h3>Arraia-jamanta</h3>
+                <span class="badge vuln">Vulnerável</span>
+                <p>Gigante gentil dos oceanos, ameaçada pela pesca e poluição.</p>
+            </div>
+            <div class="card specie">
+                <img src="C:\Users\iasmy\OneDrive\Desktop\28AS511.jpg" alt="Tubarão-branco">
+                <h3>Tubarão-branco</h3>
+                <span class="badge vuln">Vulnerável</span>
+                <p>Predador de topo, fundamental para o equilíbrio marinho.</p>
+            </div>
+            <div class="card specie">
+                <img src="C:\Users\iasmy\OneDrive\Desktop\_120878537_4cfca0d7-2b27-474f-93b7-4c31269c5cdf.jpg" alt="Polvo-comum">
+                <h3>Polvo-comum</h3>
+                <span class="badge ok">Pouco preocupante</span>
+                <p>Inteligente e adaptável, vive em diversos ambientes costeiros.</p>
+            </div>
+            <div class="card specie">
+                <img src="C:\Users\iasmy\OneDrive\Desktop\clara-cordero-wHVoA1n8ciA-unsplash-scaled.jpg" alt="Estrela-do-mar">
+                <h3>Estrela-do-mar</h3>
+                <span class="badge ok">Pouco preocupante</span>
+                <p>Importante na limpeza dos recifes, alimentando-se de moluscos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ameaças -->
+    <section>
+        <h2>Ameaças</h2>
+        <div class="grid threat-grid">
+            <div class="card">
+                <h3>Poluição</h3>
+                <p>Resíduos e microplásticos afetam a saúde marinha.</p>
+            </div>
+            <div class="card">
+                <h3>Pesca predatória</h3>
+                <p>Retira espécies-chave e desequilibra ecossistemas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ações -->
+    <section>
+        <h2>O que você pode fazer</h2>
+        <div class="grid action-grid">
+            <div class="card">
+                <h3>Reduzir plásticos</h3>
+                <p>Opte por reutilizáveis para evitar poluir os oceanos.</p>
+            </div>
+            <div class="card">
+                <h3>Consumir pescado sustentável</h3>
+                <p>Prefira peixes de origem controlada e certificada.</p>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<script>
+// Filtro de espécies
+document.getElementById('search').addEventListener('input', function() {
+    const searchTerm = this.value.toLowerCase();
+    document.querySelectorAll('.specie').forEach(function(card) {
+        const name = card.querySelector('h3').textContent.toLowerCase();
+        card.style.display = name.includes(searchTerm) ? '' : 'none';
+    });
+});
+</script>
+
+</body>
+</html>
